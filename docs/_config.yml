@@ -1,0 +1,19 @@
+# ScreenVisor user guide. GitHub Pages: Settings > Pages > main /docs.
+title: ScreenVisor
+description: Keys, mouse and every command on screen, for Blender tutorials and shorts.
+version: 1.0.0                    # = blender_manifest.toml (tools/build_docs.py checks it)
+theme_key: screenvisor-docs-theme
+markdown: kramdown
+kramdown:
+  auto_ids: true                  # the ? button of the panel opens page.html#<heading id>
+nav:                              # in panel order
+  - title: Overview
+    url: /
+  - title: The panel
+    url: /panel.html
+  - title: Looks, mice and layouts
+    url: /looks.html
+  - title: Tutorials and shorts
+    url: /shorts.html
+  - title: Limits and help
+    url: /limits.html
