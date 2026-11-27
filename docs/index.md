@@ -51,4 +51,4 @@ To update, disable the old version, drag in the new zip and enable it. No restar
 
 ## Licence
 
-ScreenVisor is one complete product: no key, no account, no online check, nothing sent anywhere. The code is GPL-3.0-or-later; the bundled fonts (Archivo Narrow, IBM Plex Sans and Mono) are under the SIL Open Font License. **Free for teaching and research at universities:** write from your university address to the support e-mail and you get a free download.
+ScreenVisor is one complete product: no key, no account, no online check, nothing sent anywhere. The code is GPL-3.0-or-later; the bundled fonts (Archivo Narrow, IBM Plex Sans and Mono) are under the SIL Open Font License.
