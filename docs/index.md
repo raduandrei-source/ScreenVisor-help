@@ -7,6 +7,8 @@ ScreenVisor is a Blender add-on for people who make tutorials and shorts. It sho
 
 <figure class="video"><video src="{{ '/media/screenvisor-short.mp4' | relative_url }}" poster="{{ '/media/short-poster.jpg' | relative_url }}" controls muted loop playsinline preload="none"></video><figcaption>A 30-second short made by ScreenVisor itself: a scripted Blender session, the 9:16 visor closed on the view, the Glass look. Every key, every command and its menu path are on screen; nothing was added in editing except the captions.</figcaption></figure>
 
+<figure class="video"><video src="{{ '/media/screenvisor-unique.mp4' | relative_url }}" poster="{{ '/media/unique-poster.jpg' | relative_url }}" controls muted loop playsinline preload="none"></video><figcaption>What key-display add-ons usually don't show: the keys typed inside a command, the menu path and the shortcut, a cancelled command, the path of a command run from search, a modifier change with its values, and the Glass look bending the view.</figcaption></figure>
+
 ## What you see on screen
 
 - **Every key, also inside a command.** When you scale, type Z and 3, the card reads *Scale · Z · 3* while the scale runs, then the value it used. Esc shows the command as cancelled. Numbers typed in a row read as one value: `1.5`.
