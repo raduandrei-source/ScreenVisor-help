@@ -26,11 +26,13 @@ What everything looks like. A **preset** sets all of it at once; colors, layout 
 
 ### Look
 
-The picture shows the current preset: an action card, two key rows and the mouse. **All Presets** opens the gallery. Under it, the preset list, **Revert** (appears when you changed something), **+** to save the current look as your own preset and **−** to delete one of yours.
+The picture shows the current preset: an action card, two key rows and the mouse. **Click the picture** to see every preset in a gallery. Under it, the preset list, **Revert** (appears when you changed something), **+** to save the current look as your own preset and **−** to delete one of yours.
 
 ### Colors, Layout, Mouse
 
-Click a title (**Colors ›**, **Layout ›**, **Mouse ›**) to open its gallery. The gallery opens next to the sidebar and stays open while you look: **click a picture** to use it, click anywhere outside it or press **Esc** to close it without a change. The current choice has a frame.
+The three pictures show the current colors, layout and mouse. **Click a picture** to open its gallery. The gallery opens next to the sidebar and stays open while you look: click a picture in it to use it, click anywhere outside it or press **Esc** to close it without a change. The current choice has a frame.
+
+While ScreenVisor is stopped, a click on a picture opens Blender's own picture menu instead: pick one in it the same way (it closes when the mouse leaves it).
 
 <div class="row-shots">
 <figure class="shot"><img src="img/gallery-mouse.png" alt="Mouse gallery" width="420" loading="lazy"><figcaption>The mouse gallery. Every variant is shown in [Looks, mice and layouts](looks.html).</figcaption></figure>

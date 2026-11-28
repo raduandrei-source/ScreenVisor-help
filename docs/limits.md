@@ -39,4 +39,4 @@ Write to **gmcis.cutvisor@gmail.com** with the Blender version, the ScreenVisor 
 
 ## Version history
 
-**1.0.0** — first release: keys and mouse, keys inside commands, action cards with menu path, shortcut and values, cancel detection, modifier cards, nine mouse styles with SpaceMouse and pen, presets, colors, layouts and galleries, the short visor, spotlight, chapter titles, Record mode with subtitles, chapters and a shortcut list, kept autosave. Blender 4.2 LTS to 5.3.
+**1.0.0** — first release: keys and mouse, keys inside commands, action cards with menu path, shortcut and values, cancel detection, modifier cards, nine mouse styles with SpaceMouse and pen, presets, colors, layouts and galleries opened by clicking their pictures, the Glass lens, the short visor, spotlight, chapter titles, Record mode with subtitles, chapters and a shortcut list, kept autosave. Blender 4.2 LTS to 5.3.

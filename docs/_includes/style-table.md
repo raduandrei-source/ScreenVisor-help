@@ -21,6 +21,8 @@
 | Shape | **Shadow** | 0 (0–60) | Soft shadow size |
 | Shape | **Shadow Strength** | 0.35 (0–1) |  |
 | Shape | **Glow** | 0 (0–60) | Colored halo around caps, in the accent color |
+| Shape | **Glass Lens** | 0 (0–1) | Caps and cards bend what is behind them, like a glass capsule: strongest at the rounded edge |
+| Shape | **Frost** | 0.6 (0–1) | How much the glass blurs what is behind it |
 | Shape | **Mouse** | Hairline | How the mouse is drawn. Hairline, Glass, Classic, Egg, Buttons, Dots, Cap, Trackball, Pen |
 | Shape | **Visor Frame** | Corners | How the short visor is outlined. Corners, Line, None |
 | Colors | **Key** | #29292b, alpha 0.92 |  |

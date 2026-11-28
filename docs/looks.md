@@ -13,6 +13,15 @@ A preset sets fonts, sizes, shapes, colors, motion and the mouse at once.
 
 The **Hairline**, **Glass**, **Paper** and **Quiet Text** presets are the quiet ones: soft contrast, thin or no borders, one capsule for a whole combination (*Ctrl Shift D*) with the modifiers in a softer tone. The others draw one key cap per key.
 
+### Glass
+
+**Glass** is a real lens: the keys and the cards bend what is behind them, like a glass capsule. The grid lines and the edges of your model curve at the rounded rim, the middle is magnified a little, and the rim catches the light. Two settings in Style ▸ Expert ▸ Shape set it for any look:
+
+- **Glass Lens** — how much the plates bend the view (0 is off; Glass uses 0.75).
+- **Frost** — how much the glass blurs what is behind it.
+
+Keep the plate colors fairly transparent (the alpha of Key and Card in Colors) so the bent view shows through.
+
 ## Colors
 
 A color family changes only colors: key plates and text, modifiers, the card, the accent, the mouse, the ripples, the visor frame and the chapter titles. Shapes and sizes stay. **Colors from Blender Theme** (Style ▸ Expert ▸ Colors) builds one from your current Blender theme.
@@ -29,7 +38,7 @@ A layout changes only where things sit: the corner, keys in a column or in one l
 
 ## Mice
 
-The drawn mouse has a fixed place next to the keys and is 2 key rows tall by default (**Mouse** size in Size and Type). The pressed button is lit; the wheel grows when the middle button is down and shows an arrow when it scrolls.
+The drawn mouse has a fixed place next to the keys and is 2 key rows tall by default (**Mouse** size in Size and Type). The pressed button is lit; the wheel grows when the middle button is down and shows an arrow when it scrolls. The pictures below show each mouse over the grey of the 3D View, where it is drawn.
 
 {% include mice.html %}
 
