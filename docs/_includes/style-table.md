@@ -37,6 +37,7 @@
 | Colors | **Confirmed** | #61cc73, alpha 1.00 |  |
 | Colors | **Cancelled** | #eb524c, alpha 1.00 |  |
 | Colors | **Mouse** | #333338, alpha 0.92 |  |
+| Colors | **Mouse Line** | #ededed, alpha 0.75 | Lines of the Hairline, Cap, Dots and Pen mice. Dark on a light scene, light on a dark one |
 | Colors | **Click Ripple** | #ffffff, alpha 0.85 |  |
 | Colors | **Mask** | #000000, alpha 0.62 | Outside the visor and the spotlight |
 | Colors | **Visor Frame** | #ffffff, alpha 0.85 |  |

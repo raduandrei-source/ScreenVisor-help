@@ -39,4 +39,6 @@ Write to **gmcis.cutvisor@gmail.com** with the Blender version, the ScreenVisor 
 
 ## Version history
 
+**1.0.1** — **Mouse Line**, a new color: the lines of the Hairline, Cap, Dots and Pen mice, dark on a light scene. After choosing from a gallery opened by a panel picture, the next key now reaches Blender (Blender's own picture menu, still open under the gallery, took it). A click on a panel button or slider no longer shows as *LMB drag*, and the mouse button no longer stays lit after it.
+
 **1.0.0** — first release: keys and mouse, keys inside commands, action cards with menu path, shortcut and values, cancel detection, modifier cards, nine mouse styles with SpaceMouse and pen, presets, colors, layouts and galleries opened by clicking their pictures, the Glass lens, the short visor, spotlight, chapter titles, Record mode with subtitles, chapters and a shortcut list, kept autosave. Blender 4.2 LTS to 5.3.

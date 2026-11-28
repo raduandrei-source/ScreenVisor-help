@@ -26,6 +26,8 @@ Keep the plate colors fairly transparent (the alpha of Key and Card in Colors) s
 
 A color family changes only colors: key plates and text, modifiers, the card, the accent, the mouse, the ripples, the visor frame and the chapter titles. Shapes and sizes stay. **Colors from Blender Theme** (Style ▸ Expert ▸ Colors) builds one from your current Blender theme.
 
+**Mouse Line** (Style ▸ Expert ▸ Colors) is the color of the lines of the Hairline, Cap, Dots and Pen mice. A family or a preset sets it light, for the usual dark Blender scene; on a light scene (a white floor, a light theme) set it dark so the mouse stays visible. Choosing another family or preset sets it again.
+
 {% include colors.html %}
 
 ## Layouts

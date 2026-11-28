@@ -1,7 +1,7 @@
 # ScreenVisor user guide. GitHub Pages: Settings > Pages > main /docs.
 title: ScreenVisor
 description: Keys, mouse and every command on screen, for Blender tutorials and shorts.
-version: 1.0.0                    # = blender_manifest.toml (tools/build_docs.py checks it)
+version: 1.0.1                    # = blender_manifest.toml (tools/build_docs.py checks it)
 theme_key: screenvisor-docs-theme
 markdown: kramdown
 kramdown:
